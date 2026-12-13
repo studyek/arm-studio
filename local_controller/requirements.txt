@@ -1,0 +1,7 @@
+pyserial==3.5
+rich>=13,<15
+numpy>=2,<3
+opencv-python==4.12.0.88
+PyQt5==5.15.9
+ultralytics==8.4.229
+ultralytics-thop==2.2.5
